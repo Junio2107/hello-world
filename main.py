@@ -8,3 +8,7 @@ for i in lista:
 
 nome = "Junio Tomas dos Santos"
 print(f"Meu nome é {nome}. {i}*2 = {multiplo}")
+
+frutas = ["banana", "maçã", "laranja", "uva"]
+for fruta in frutas:
+    print(fruta)
